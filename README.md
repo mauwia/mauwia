@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Mavia 👋</h1>
+<!-- <h1 align="center">Hi, I'm Mavia 👋</h1>
 <h3 align="center">Backend engineer · 5+ years in Web3 · M.Sc. Cybersecurity student in Germany</h3>
 
 <p align="center">
@@ -59,4 +59,4 @@ npx hi-mavia
 <p align="center">
   <img alt="Mavia's GitHub stats" src="https://github-readme-stats.vercel.app/api?username=mauwia&show_icons=true&theme=nightowl&hide_border=true&bg_color=0D1117" width="440" />
   <img alt="Mavia's top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mauwia&langs_count=8&layout=compact&theme=nightowl&hide_border=true&bg_color=0D1117" width="340" />
-</p>
+</p> -->
